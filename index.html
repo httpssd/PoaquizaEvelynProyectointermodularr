@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificador y Calculador de IP</title>
+  <link rel="stylesheet" href="intermo.css?v=3">
+</head>
+<body>
+  <main class="app">
+    <header class="encabezado">
+      <h1>UNIDAD EDUCATIVA "HISPANO AMÉRICA"</h1>
+    </header>
+
+    <section class="zona-superior">
+      <div class="columna-izquierda">
+        <section class="formulario panel-clase">
+          <h2>SELECCIONA RANGO DE LA IP</h2>
+          <div class="contenido-panel opciones">
+            <label><input type="radio" name="clase" value="A"> CLASE A</label>
+            <label><input type="radio" name="clase" value="B"> CLASE B</label>
+            <label><input type="radio" name="clase" value="C"> CLASE C</label>
+          </div>
+        </section>
+
+        <section class="formulario panel-rango">
+          <h2>RANGO DE SUB REDES</h2>
+          <div class="contenido-panel rango-grid">
+            <label for="rangoInicial">Inicial</label>
+            <input id="rangoInicial" type="text" disabled>
+            <label for="rangoFinal">Final</label>
+            <input id="rangoFinal" type="text" disabled>
+          </div>
+        </section>
+      </div>
+
+      <section class="formulario panel-ip">
+        <h2>INGRESAR DIRECCIÓN IP</h2>
+        <div class="contenido-panel ip-contenido">
+          <div class="ip-inputs">
+            <input class="octeto" id="o1" type="text" maxlength="3" disabled placeholder="000">
+            <span>.</span>
+            <input class="octeto" id="o2" type="text" maxlength="3" disabled placeholder="000">
+            <span>.</span>
+            <input class="octeto" id="o3" type="text" maxlength="3" disabled placeholder="000">
+            <span>.</span>
+            <input class="octeto" id="o4" type="text" maxlength="3" disabled placeholder="000">
+            <button id="validar" class="btn btn-validar" disabled>✓ Validar IP</button>
+          </div>
+
+          <div class="cantidad-linea">
+            <label for="cantidad">Cuántas IP desea generar:</label>
+            <input id="cantidad" type="text" maxlength="4" disabled value="">
+          </div>
+
+          <div class="botones">
+            <button id="generar" class="btn" disabled>
+              <img src="assets/calculadora.png" alt=""> Generar
+            </button>
+            <button id="borrar" class="btn" disabled>× Borrar</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="formulario logo-panel" aria-label="Logo de la institución">
+        <div class="contenido-panel logo-contenido">
+          <img src="assets/logo.gif" alt="Logo Unidad Educativa Hispano América">
+        </div>
+      </section>
+
+    </section>
+
+    <section class="formulario tabla-panel">
+      <h2>CALCULAR SUB REDES</h2>
+      <div class="contenido-panel tabla">
+        <div><h3>N. Red</h3><textarea id="listaRed" readonly></textarea></div>
+        <div><h3>Dirección</h3><textarea id="listaDireccion" readonly></textarea></div>
+        <div><h3>Primera red</h3><textarea id="listaPrimera" readonly></textarea></div>
+        <div><h3>Última red</h3><textarea id="listaUltima" readonly></textarea></div>
+        <div><h3>Broadcast</h3><textarea id="listaBroadcast" readonly></textarea></div>
+        <div><h3>Máscara de red</h3><textarea id="listaMascara" readonly></textarea></div>
+        <div><h3>Salto de Red</h3><textarea id="listaSalto" readonly></textarea></div>
+        <div><h3>Puerta de enlace</h3><textarea id="listaPuerta" readonly></textarea></div>
+      </div>
+      <button id="salir" class="btn-salir"><img src="assets/salir.ico" alt=""> Salir</button>
+    </section>
+  </main>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>
